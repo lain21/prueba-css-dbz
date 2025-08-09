@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DBZ Figuras — Colecciones Banpresto</title>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Menú principal">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <img src="assets/img/logo-dbz.png" alt="Logo Dragon Ball Z" />
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menú">
+      <label for="nav-toggle" class="hamburger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="side-nav" aria-label="Secciones del sitio">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#proximamente">Próximamente</a></li>
+          <li><a href="#footer-contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content" id="inicio">
+      <section>
+        <h1>Figuras Dragon Ball Z</h1>
+        <p>Clearise, GX Materia, Match Makers e Ichiban — colección y galería con efectos.</p>
+      </section>
+
+      <!-- Galería -->
+      <section class="gallery" id="galeria" aria-labelledby="ttl-galeria">
+        <h2 id="ttl-galeria">Galería de Figuras</h2>
+        <div class="gallery-grid">
+          <figure>
+            <img src="assets/img/goku-clearise.jpg" alt="Goku Clearise — Banpresto">
+            <figcaption>Goku Clearise — Banpresto</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/gohan-clearise.jpg" alt="Gohan Clearise — Banpresto">
+            <figcaption>Gohan Clearise — Banpresto</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/vegeta-gxmateria.jpg" alt="Vegeta GX Materia — Banpresto">
+            <figcaption>Vegeta GX Materia — Banpresto</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/roshi-gxmateria.png" alt="Roshi GX Materia — Banpresto">
+            <figcaption>Roshi GX Materia — Banpresto</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/goku-vs-vegeta-match.jpg" alt="Goku vs Vegeta Match Makers — Banpresto">
+            <figcaption>Goku vs Vegeta Match Makers — Banpresto</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/goku-vs-Freezer-match.jpg" alt="Goku vs Freezer Match Makers — Banpresto">
+            <figcaption>Goku vs Freezer Match Makers — Banpresto</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Próximamente -->
+      <section id="proximamente" aria-labelledby="ttl-proximamente" class="proximamente">
+        <h2 id="ttl-proximamente">Próximamente</h2>
+        <div class="proximamente-grid">
+          <figure>
+            <img src="assets/img/goku-ssj4.jpg" alt="Goku SSJ4 — Próximamente">
+            <figcaption>Goku SSJ4 (Ichiban Kuji)</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/vegeta-blue-evo.jpg" alt="Vegeta Blue Evolution — Próximamente">
+            <figcaption>Vegeta Blue Evolution (Clearise)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer id="footer-contacto" class="site-footer" aria-label="Pie de página">
+        <div class="footer-container">
+          <div class="footer-contact">
+            <h3>Contacto</h3>
+            <p>Email: contacto@dbzfiguras.com</p>
+            <p>Teléfono: +56 9 1234 5678</p>
+          </div>
+          <div class="footer-social">
+            <h3>Síguenos</h3>
+            <ul>
+              <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Twitter</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2025 Fan page de figuras — No oficial DBZ</small>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+</body>
+</html>
